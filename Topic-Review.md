@@ -15,4 +15,23 @@ var fizzbuzz = function(){
 
 };
 ```
+First thing we need to to is to pass a number to our function.
+
+```javascript
+var fizzbuzz = function(num){
+
+};
+```
+
+The pass the first error message we need to write a `if-statement` that returns `Fizz` if the number is dividable by 3.
+
+```javascript
+var fizzbuzz = function(num){
+  if (num % 3 === 0){
+    return "Fizz";
+  }
+};
+```
+The next step is to add the `else/if - statement` to check if the number is dividable by 5, our functions should return "Buzz".
+
 
